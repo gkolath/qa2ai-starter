@@ -1,0 +1,13 @@
+{
+  "name": "qa2ai-starter-repo",
+  "private": true,
+  "description": "QA2AI Launchpad starter repository: the Rainy Day Shop practice app, a Playwright project and the fault hunt.",
+  "scripts": {
+    "shop": "node server.js",
+    "test": "playwright test",
+    "hunt": "node scripts/fault-hunt.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
